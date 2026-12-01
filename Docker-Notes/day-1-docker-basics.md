@@ -23,3 +23,7 @@
 - `docker inspect loan-nginx` — View detailed JSON metadata.
 - `docker exec -it loan-nginx sh` — Access interactive shell inside a running container.
 - `docker rm` / `docker rmi` — Remove stopped containers and local images.
+
+
+docker run -e SPRING_DATASOURCE_URL="jdbc:mysql://host.docker.internal:3306/springDemo" -e SPRING_DATASOURCE_U
+SERNAME="root" -e SPRING_DATASOURCE_PASSWORD="root" -e JWT_SECRET="+UH8s3m3hykxnKC8u5hUkDqaZMjUsE5dg+4gFq50M2g=" -p 8080:8080 loan-api:1.0
