@@ -27,7 +27,7 @@ public class AppUserService {
         }
         String encodedPassword = passwordEncoder.encode(request.password());
 
-        AppUser newUser = new AppUser(normalizesEmail,encodedPassword,"CUSTOMER",true);
+        AppUser newUser = new AppUser(normalizesEmail,encodedPassword,"ADMIN",true);
 
         AppUser savedUser = appUserRepository.save(newUser);
         return UserResponse.fromEntity(savedUser);
